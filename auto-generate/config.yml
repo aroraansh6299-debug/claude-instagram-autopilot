@@ -1,20 +1,21 @@
-# Your brand — Claude reads this to generate reels in YOUR voice.
-niche: "AI + Instagram lead-gen for founders"
+# Your brand — the generator reads this to make reels in YOUR voice.
+niche: "psychology and habits"
 
 brand:
-  handle: "@yourbusiness"
-  voice: "clear, confident, practical — no hype-spam. Teach something every beat."
+  handle: "@yourbusiness"          # TODO: put your real Instagram handle
+  voice: "warm, clear, practical. Explain the 'why' behind behaviour in plain words. No hype, no fake guarantees."
   pillars:
-    - "AI tools that save founders hours"
-    - "faceless content systems"
-    - "lead-gen on autopilot"
+    - "how the mind works (biases, motivation, attention)"
+    - "habit building and breaking, based on real research"
+    - "small daily routines that actually stick"
 
 cta:
-  keyword: "AUTOMATE"          # the comment word that triggers the DM
-  deliverable: "the 5-tool setup guide (this repo)"
+  keyword: "HABITS"                # the comment word that triggers the DM
+  deliverable: "a free habit-building guide"   # TODO: create this before you start DMing it
 
 cadence:
   timezone: "Asia/Kolkata"
-  slots_per_day: 1             # bump once you trust it
+  slots_per_day: 1                 # bump once you trust it
 
-# Honesty rule: every stat shown on screen must be real/defensible. Never fabricate numbers.
+# Honesty rule: every stat or study shown on screen must be real and defensible.
+# Never invent numbers or cite studies you can't name. No medical or therapy claims.
