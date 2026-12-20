@@ -1,0 +1,51 @@
+{
+  "handle": "@whyit.stings",
+  "slides": [
+    {
+      "kind": "hook",
+      "tag": "THE HABIT MYTH",
+      "headline": "Disciplined people don't have more willpower"
+    },
+    {
+      "kind": "tool",
+      "n": 1,
+      "headline": "Fewer battles:",
+      "emphasis": "not more grit",
+      "body": "Research shows consistent people experience less internal conflict. They avoid temptations instead of fighting them."
+    },
+    {
+      "kind": "tool",
+      "n": 2,
+      "headline": "Context cues:",
+      "emphasis": "43% of your day",
+      "body": "Wendy Wood's research found 43% of daily actions are triggered by environment. Change your room, not your mindset."
+    },
+    {
+      "kind": "tool",
+      "n": 3,
+      "important": true,
+      "headline": "The 1-day rule:",
+      "emphasis": "never panic",
+      "body": "UCL habit data proves missing a single day does not derail habit formation. The only thing that breaks it is quitting."
+    },
+    {
+      "kind": "tool",
+      "n": 4,
+      "headline": "Lower the floor:",
+      "emphasis": "protect identity",
+      "body": "On low-energy days, do the 2-minute version. Doing a little keeps your identity alive until tomorrow."
+    },
+    {
+      "kind": "tool",
+      "n": 5,
+      "headline": "If-Then plans:",
+      "emphasis": "kill hesitation",
+      "body": "Pair habits with a time and place: 'If it is 7 AM in the kitchen, then I read.' Pre-deciding stops debate."
+    },
+    {
+      "kind": "cta",
+      "emphasis": "HABITS",
+      "body": "and I'll DM you our free habit-building guide"
+    }
+  ]
+}
