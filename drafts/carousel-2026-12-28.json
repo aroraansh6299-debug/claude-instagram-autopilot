@@ -1,0 +1,51 @@
+{
+  "handle": "@whyit.stings",
+  "slides": [
+    {
+      "kind": "hook",
+      "tag": "BEHAVIORAL SCIENCE",
+      "headline": "You don't lack discipline. You have friction."
+    },
+    {
+      "kind": "tool",
+      "n": 1,
+      "headline": "The 16-second rule:",
+      "emphasis": "small delays win",
+      "body": "When researchers delayed elevator doors by 16 seconds, stair use surged and elevator trips dropped 33%. Signs did nothing."
+    },
+    {
+      "kind": "tool",
+      "n": 2,
+      "headline": "Distance friction:",
+      "emphasis": "3.7 vs 5.1 miles",
+      "body": "Data shows people living 3.7 miles from the gym visit 5 times a month. At 5.1 miles, it drops to once. Proximity beats grit."
+    },
+    {
+      "kind": "tool",
+      "n": 3,
+      "important": true,
+      "headline": "Lewin's principle:",
+      "emphasis": "remove resistance",
+      "body": "Psychologist Kurt Lewin found behavior changes faster by removing obstacles than by pushing harder. Stop trying harder—remove friction."
+    },
+    {
+      "kind": "tool",
+      "n": 4,
+      "headline": "Activation energy:",
+      "emphasis": "the 20-second shift",
+      "body": "Reduce setup time by 20 seconds. Put the book on your pillow or your shoes by the door. Zero start effort creates instant momentum."
+    },
+    {
+      "kind": "tool",
+      "n": 5,
+      "headline": "The default effect:",
+      "emphasis": "decide beforehand",
+      "body": "Studies show people keep default choices over 80% of the time. Set your environment tonight so the good habit is the easiest choice."
+    },
+    {
+      "kind": "cta",
+      "emphasis": "HABITS",
+      "body": "and I'll DM you our free habit-building guide"
+    }
+  ]
+}
