@@ -1,0 +1,51 @@
+{
+  "handle": "@whyit.stings",
+  "slides": [
+    {
+      "kind": "hook",
+      "tag": "RESOLUTION PSYCHOLOGY",
+      "headline": "Why your New Year resolutions always fail"
+    },
+    {
+      "kind": "tool",
+      "n": 1,
+      "headline": "Fresh start effect:",
+      "emphasis": "emotion fades fast",
+      "body": "Wharton research shows January 1 gives an illusion of a clean slate. But motivation is an emotion—it vanishes unless anchored to physical cues."
+    },
+    {
+      "kind": "tool",
+      "n": 2,
+      "headline": "Approach framing:",
+      "emphasis": "start, don't stop",
+      "body": "A 1,066-person study found people setting 'approach' goals (start walking) were significantly more successful than 'avoidance' goals (quit sugar)—59% vs 47%."
+    },
+    {
+      "kind": "tool",
+      "n": 3,
+      "important": true,
+      "headline": "Expect the slip:",
+      "emphasis": "slips are normal",
+      "body": "In a 2-year study of resolvers, 53% of successful people slipped an average of 14 times. A slip is not a relapse—all-or-nothing thinking is what kills habits."
+    },
+    {
+      "kind": "tool",
+      "n": 4,
+      "headline": "If-Then triggers:",
+      "emphasis": "kill daily debate",
+      "body": "Behavioral research shows pre-committing to a specific cue ('When X happens, I will do Y') automates action by removing daily hesitation."
+    },
+    {
+      "kind": "tool",
+      "n": 5,
+      "headline": "The 66-day rule:",
+      "emphasis": "forget 21 days",
+      "body": "UCL research found building an automatic habit takes an average of 66 days, ranging up to 254 days. Pace yourself—consistency beats intensity."
+    },
+    {
+      "kind": "cta",
+      "emphasis": "HABITS",
+      "body": "and I'll DM you our free habit-building guide"
+    }
+  ]
+}
